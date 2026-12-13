@@ -1,5 +1,211 @@
+/* CSS RESET */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+/* CSS UTIL */
+
+.txtblack {
+    color: black;
+}
+
+/* CSS PROP */
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+h1 {
+    letter-spacing: 1px;
+    font-size: 2.4em;
+    word-spacing: 5px;
+}
+
+p {
+    color: grey;
+    font-size: 0.8em;
+}
+
+/* HEADER */
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.check-box {
+    margin-top: 10px;
+    margin-left: auto;
+}
+
+/* SWITCH STILE IOS */
+
+.ios-switch span {
+    color: grey;
+    font-size: 0.8em;
+}
+
+.ios-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    cursor: pointer;
+}
+
+.ios-switch input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.ios-switch .track {
+    position: relative;
+    width: 40px;
+    height: 24px;
+    border-radius: 999px;
+    background: #e9e9ea;
+    transition: background 0.2s ease;
+}
+
+.ios-switch .track::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.ios-switch input:checked+.track {
+    background: black;
+}
+
+.ios-switch input:checked+.track::after {
+    transform: translateX(16px);
+}
+
+.ios-switch input:focus-visible+.track {
+    outline: 2px solid #007aff;
+    outline-offset: 2px;
+}
+
+/* INIZIALIZZAZIONE CARD */
+
+.card {
+    flex-basis: calc(100% / 3 - 40px / 3);
+    flex-grow: 1;
+    min-width: 330px;
+    padding: 45px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* CONTENUTO CARD */
+
+.price {
+    margin: 25px 0;
+    text-align: center;
+}
+
+.value {
+    color: black;
+    font-weight: bolder;
+    font-size: 3.5em;
+}
+
+.currency {
+    font-size: 1.3em;
+    color: black;
+    font-weight: bolder;
+}
+
+.annual-payment {
+    font-size: 0.8em;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.discount {
+    background-color: #E3E3E3;
+    padding: 5px;
+    border-radius: 8px;
+    letter-spacing: 1px;
+}
+
+/* LINK STILE BOTTONE */
+
+a {
+    width: 100%;
+    color: white;
+    font-weight: bolder;
+    display: block;
+    padding: 20px 0px;
+    border-radius: 15px;
+    background-color: #6500FF;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* LISTE */
+
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+li {
+    margin-top: 20px;
+    list-style: none;
+    font-size: 0.9em;
+    flex-basis: calc(100% / 2);
+    min-width: 250px;
+}
+
+i {
+    font-size: 1.6em;
+    margin-right: 10px;
+}
+
+/* CARD EVIDENZIATA*/
+
+.marked {
+    background-color: #6500FF;
+    color: white;
+}
+
+.marked p,
+.marked .currency,
+.marked .value {
+    color: white;
+}
+
+.marked a {
+    background-color: white;
+    color: #6500FF;
 }
