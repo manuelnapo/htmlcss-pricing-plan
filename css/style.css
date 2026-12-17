@@ -176,16 +176,14 @@ a {
 ul {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    column-gap: 40px;
+    justify-content: space-around;
 }
 
 li {
     margin-top: 20px;
     list-style: none;
     font-size: 0.9em;
-    flex-basis: calc(100% / 2 - 80px * 2);
-    min-width: 250px;
+    width: 350px;
 }
 
 i {
